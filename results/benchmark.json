@@ -1,0 +1,25 @@
+{
+  "python": "3.14.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "repeats": 3,
+  "results": [
+    {
+      "records": 1000,
+      "seconds": 0.01954969996586442,
+      "records_per_second": 51151.68016624768,
+      "alerts": 0
+    },
+    {
+      "records": 10000,
+      "seconds": 0.19007159990724176,
+      "records_per_second": 52611.75264942355,
+      "alerts": 0
+    },
+    {
+      "records": 100000,
+      "seconds": 2.6137705999426544,
+      "records_per_second": 38258.90458871715,
+      "alerts": 0
+    }
+  ]
+}

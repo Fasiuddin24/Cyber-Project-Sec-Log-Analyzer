@@ -1,0 +1,269 @@
+{
+  "summary": {
+    "events_processed": 196,
+    "records_rejected": 0,
+    "blank_lines": 0,
+    "alerts_total": 11,
+    "alerts_by_severity": {
+      "High": 5,
+      "Low": 1,
+      "Medium": 5
+    },
+    "alerts_by_rule": {
+      "R1": 5,
+      "R2": 2,
+      "R3": 2,
+      "R4": 1,
+      "R5": 1
+    }
+  },
+  "alerts": [
+    {
+      "alert_id": "ALR-0001",
+      "timestamp": "2026-03-02T13:01:40",
+      "rule_id": "R1",
+      "rule_name": "Repeated failed logins",
+      "severity": "Medium",
+      "affected_entity": "user=svc_batch",
+      "reason": "5 failed logins for user 'svc_batch' within 100s (threshold 5 within 300s)",
+      "evidence_event_ids": [
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "evidence_summary": "line 83: 2026-03-02T13:00:00 LOGIN_FAILED user=svc_batch ip=10.0.2.10 | line 84: 2026-03-02T13:00:25 LOGIN_FAILED user=svc_batch ip=10.0.2.10 | line 85: 2026-03-02T13:00:50 LOGIN_FAILED user=svc_batch ip=10.0.2.10 | line 86: 2026-03-02T13:01:15 LOGIN_FAILED user=svc_batch ip=10.0.2.10 | line 87: 2026-03-02T13:01:40 LOGIN_FAILED user=svc_batch ip=10.0.2.10"
+    },
+    {
+      "alert_id": "ALR-0002",
+      "timestamp": "2026-03-02T14:00:50",
+      "rule_id": "R1",
+      "rule_name": "Repeated failed logins",
+      "severity": "Medium",
+      "affected_entity": "user=bob",
+      "reason": "6 failed logins for user 'bob' within 50s (threshold 5 within 300s)",
+      "evidence_event_ids": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "evidence_summary": "line 90: 2026-03-02T14:00:00 LOGIN_FAILED user=bob ip=203.0.113.50 | line 91: 2026-03-02T14:00:10 LOGIN_FAILED user=bob ip=203.0.113.50 | line 92: 2026-03-02T14:00:20 LOGIN_FAILED user=bob ip=203.0.113.50 | line 93: 2026-03-02T14:00:30 LOGIN_FAILED user=bob ip=203.0.113.50 | line 94: 2026-03-02T14:00:40 LOGIN_FAILED user=bob ip=203.0.113.50 | line 95: 2026-03-02T14:00:50 LOGIN_FAILED user=bob ip=203.0.113.50"
+    },
+    {
+      "alert_id": "ALR-0003",
+      "timestamp": "2026-03-02T14:34:00",
+      "rule_id": "R1",
+      "rule_name": "Repeated failed logins",
+      "severity": "Medium",
+      "affected_entity": "user=judy",
+      "reason": "5 failed logins for user 'judy' within 240s (threshold 5 within 300s)",
+      "evidence_event_ids": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "evidence_summary": "line 96: 2026-03-02T14:30:00 LOGIN_FAILED user=judy ip=203.0.113.51 | line 97: 2026-03-02T14:31:00 LOGIN_FAILED user=judy ip=203.0.113.51 | line 98: 2026-03-02T14:32:00 LOGIN_FAILED user=judy ip=203.0.113.51 | line 99: 2026-03-02T14:33:00 LOGIN_FAILED user=judy ip=203.0.113.51 | line 100: 2026-03-02T14:34:00 LOGIN_FAILED user=judy ip=203.0.113.51"
+    },
+    {
+      "alert_id": "ALR-0004",
+      "timestamp": "2026-03-02T15:02:10",
+      "rule_id": "R2",
+      "rule_name": "Successful login after failures",
+      "severity": "High",
+      "affected_entity": "user=carol",
+      "reason": "Successful login for 'carol' from 203.0.113.52 after 4 failed attempts within 300s (minimum 3)",
+      "evidence_event_ids": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "evidence_summary": "line 101: 2026-03-02T15:00:00 LOGIN_FAILED user=carol ip=203.0.113.52 | line 102: 2026-03-02T15:00:30 LOGIN_FAILED user=carol ip=203.0.113.52 | line 103: 2026-03-02T15:01:00 LOGIN_FAILED user=carol ip=203.0.113.52 | line 104: 2026-03-02T15:01:30 LOGIN_FAILED user=carol ip=203.0.113.52 | line 105: 2026-03-02T15:02:10 LOGIN_SUCCESS user=carol ip=203.0.113.52"
+    },
+    {
+      "alert_id": "ALR-0005",
+      "timestamp": "2026-03-02T15:31:00",
+      "rule_id": "R1",
+      "rule_name": "Repeated failed logins",
+      "severity": "Medium",
+      "affected_entity": "user=mallory",
+      "reason": "7 failed logins for user 'mallory' within 60s (threshold 5 within 300s)",
+      "evidence_event_ids": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "evidence_summary": "line 106: 2026-03-02T15:30:00 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 107: 2026-03-02T15:30:10 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 108: 2026-03-02T15:30:20 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 109: 2026-03-02T15:30:30 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 110: 2026-03-02T15:30:40 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 111: 2026-03-02T15:30:50 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 112: 2026-03-02T15:31:00 LOGIN_FAILED user=mallory ip=203.0.113.53"
+    },
+    {
+      "alert_id": "ALR-0006",
+      "timestamp": "2026-03-02T15:31:30",
+      "rule_id": "R2",
+      "rule_name": "Successful login after failures",
+      "severity": "High",
+      "affected_entity": "user=mallory",
+      "reason": "Successful login for 'mallory' from 203.0.113.53 after 7 failed attempts within 300s (minimum 3)",
+      "evidence_event_ids": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "evidence_summary": "line 106: 2026-03-02T15:30:00 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 107: 2026-03-02T15:30:10 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 108: 2026-03-02T15:30:20 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 109: 2026-03-02T15:30:30 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 110: 2026-03-02T15:30:40 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 111: 2026-03-02T15:30:50 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 112: 2026-03-02T15:31:00 LOGIN_FAILED user=mallory ip=203.0.113.53 | line 113: 2026-03-02T15:31:30 LOGIN_SUCCESS user=mallory ip=203.0.113.53"
+    },
+    {
+      "alert_id": "ALR-0007",
+      "timestamp": "2026-03-02T16:00:00",
+      "rule_id": "R3",
+      "rule_name": "Privileged account change",
+      "severity": "High",
+      "affected_entity": "user=backdoor01",
+      "reason": "ACCOUNT_CREATED involving privileged group 'Administrators' for account 'backdoor01'",
+      "evidence_event_ids": [
+        114
+      ],
+      "evidence_summary": "line 114: 2026-03-02T16:00:00 ACCOUNT_CREATED user=backdoor01 ip=10.0.0.5"
+    },
+    {
+      "alert_id": "ALR-0008",
+      "timestamp": "2026-03-02T16:05:00",
+      "rule_id": "R3",
+      "rule_name": "Privileged account change",
+      "severity": "High",
+      "affected_entity": "user=ivan",
+      "reason": "PRIVILEGE_CHANGE involving privileged group 'sudo' for account 'ivan'",
+      "evidence_event_ids": [
+        115
+      ],
+      "evidence_summary": "line 115: 2026-03-02T16:05:00 PRIVILEGE_CHANGE user=ivan ip=10.0.0.5"
+    },
+    {
+      "alert_id": "ALR-0009",
+      "timestamp": "2026-03-02T16:30:29",
+      "rule_id": "R4",
+      "rule_name": "Unusual activity volume",
+      "severity": "Medium",
+      "affected_entity": "ip=198.51.100.7",
+      "reason": "60 events for ip '198.51.100.7' within 29s (threshold 50 within 60s)",
+      "evidence_event_ids": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "evidence_summary": "line 116: 2026-03-02T16:30:00 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 117: 2026-03-02T16:30:00 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 118: 2026-03-02T16:30:01 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 119: 2026-03-02T16:30:01 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 120: 2026-03-02T16:30:02 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 121: 2026-03-02T16:30:02 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 122: 2026-03-02T16:30:03 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 123: 2026-03-02T16:30:03 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 124: 2026-03-02T16:30:04 FILE_ACCESS user=svc_backup ip=198.51.100.7 | line 125: 2026-03-02T16:30:04 FILE_ACCESS user=svc_backup ip=198.51.100.7 | (+50 more events)"
+    },
+    {
+      "alert_id": "ALR-0010",
+      "timestamp": "2026-03-02T17:01:00",
+      "rule_id": "R5",
+      "rule_name": "Repeated access denied",
+      "severity": "Low",
+      "affected_entity": "user=dave",
+      "reason": "5 access-denied events for user 'dave' within 60s (threshold 4 within 120s)",
+      "evidence_event_ids": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "evidence_summary": "line 176: 2026-03-02T17:00:00 ACCESS_DENIED user=dave ip=10.0.1.25 | line 177: 2026-03-02T17:00:15 ACCESS_DENIED user=dave ip=10.0.1.25 | line 178: 2026-03-02T17:00:30 ACCESS_DENIED user=dave ip=10.0.1.25 | line 179: 2026-03-02T17:00:45 ACCESS_DENIED user=dave ip=10.0.1.25 | line 180: 2026-03-02T17:01:00 ACCESS_DENIED user=dave ip=10.0.1.25"
+    },
+    {
+      "alert_id": "ALR-0011",
+      "timestamp": "2026-03-02T18:01:28",
+      "rule_id": "R1",
+      "rule_name": "Repeated failed logins",
+      "severity": "High",
+      "affected_entity": "user=leo",
+      "reason": "12 failed logins for user 'leo' within 88s (threshold 5 within 300s)",
+      "evidence_event_ids": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "evidence_summary": "line 186: 2026-03-02T18:00:00 LOGIN_FAILED user=leo ip=203.0.113.55 | line 187: 2026-03-02T18:00:08 LOGIN_FAILED user=leo ip=203.0.113.55 | line 188: 2026-03-02T18:00:16 LOGIN_FAILED user=leo ip=203.0.113.55 | line 189: 2026-03-02T18:00:24 LOGIN_FAILED user=leo ip=203.0.113.55 | line 190: 2026-03-02T18:00:32 LOGIN_FAILED user=leo ip=203.0.113.55 | line 191: 2026-03-02T18:00:40 LOGIN_FAILED user=leo ip=203.0.113.55 | line 192: 2026-03-02T18:00:48 LOGIN_FAILED user=leo ip=203.0.113.55 | line 193: 2026-03-02T18:00:56 LOGIN_FAILED user=leo ip=203.0.113.55 | line 194: 2026-03-02T18:01:04 LOGIN_FAILED user=leo ip=203.0.113.55 | line 195: 2026-03-02T18:01:12 LOGIN_FAILED user=leo ip=203.0.113.55 | (+2 more events)"
+    }
+  ]
+}
