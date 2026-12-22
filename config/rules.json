@@ -1,0 +1,48 @@
+{
+  "R1": {
+    "enabled": true,
+    "name": "Repeated failed logins",
+    "threshold": 5,
+    "window_seconds": 300,
+    "severity": "Medium",
+    "escalate_at_multiple": 2,
+    "escalated_severity": "High"
+  },
+  "R2": {
+    "enabled": true,
+    "name": "Successful login after failures",
+    "min_failures": 3,
+    "window_seconds": 300,
+    "severity": "High"
+  },
+  "R3": {
+    "enabled": true,
+    "name": "Privileged account change",
+    "privileged_groups": [
+      "Administrators",
+      "Domain Admins",
+      "sudo",
+      "wheel",
+      "root"
+    ],
+    "severity": "High"
+  },
+  "R4": {
+    "enabled": true,
+    "name": "Unusual activity volume",
+    "threshold": 50,
+    "window_seconds": 60,
+    "severity": "Medium",
+    "escalate_at_multiple": 2,
+    "escalated_severity": "High"
+  },
+  "R5": {
+    "enabled": true,
+    "name": "Repeated access denied",
+    "threshold": 4,
+    "window_seconds": 120,
+    "severity": "Low",
+    "escalate_at_multiple": 2,
+    "escalated_severity": "Medium"
+  }
+}
