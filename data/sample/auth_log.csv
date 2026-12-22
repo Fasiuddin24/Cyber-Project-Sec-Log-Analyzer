@@ -1,0 +1,197 @@
+timestamp,source,event_type,username,source_ip,message
+2026-03-02T08:00:33,auth-server-01,LOGIN_FAILED,carol2,10.0.1.102,Failed password for carol2 from 10.0.1.102
+2026-03-02T08:00:48,auth-server-01,LOGIN_SUCCESS,carol2,10.0.1.102,Accepted password for carol2 from 10.0.1.102
+2026-03-02T08:02:13,auth-server-01,LOGIN_SUCCESS,bob2,10.0.1.101,Accepted password for bob2 from 10.0.1.101
+2026-03-02T08:08:59,auth-server-01,LOGIN_SUCCESS,gina,10.0.1.106,Accepted password for gina from 10.0.1.106
+2026-03-02T08:10:55,auth-server-01,LOGIN_FAILED,finn,10.0.1.105,Failed password for finn from 10.0.1.105
+2026-03-02T08:11:10,auth-server-01,LOGIN_SUCCESS,finn,10.0.1.105,Accepted password for finn from 10.0.1.105
+2026-03-02T08:11:36,auth-server-01,LOGIN_SUCCESS,eve,10.0.1.104,Accepted password for eve from 10.0.1.104
+2026-03-02T08:11:38,auth-server-01,LOGIN_SUCCESS,dan,10.0.1.103,Accepted password for dan from 10.0.1.103
+2026-03-02T08:18:56,auth-server-01,LOGIN_SUCCESS,hank,10.0.1.107,Accepted password for hank from 10.0.1.107
+2026-03-02T08:20:07,auth-server-01,LOGIN_SUCCESS,alice,10.0.1.100,Accepted password for alice from 10.0.1.100
+2026-03-02T08:20:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_28.xlsx
+2026-03-02T08:26:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_33.xlsx
+2026-03-02T08:31:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_18.xlsx
+2026-03-02T08:33:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_5.xlsx
+2026-03-02T08:37:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_3.xlsx
+2026-03-02T08:44:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_23.xlsx
+2026-03-02T08:45:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_15.xlsx
+2026-03-02T08:51:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_18.xlsx
+2026-03-02T08:56:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_15.xlsx
+2026-03-02T08:58:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_36.xlsx
+2026-03-02T09:07:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_18.xlsx
+2026-03-02T09:10:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_14.xlsx
+2026-03-02T09:13:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_21.xlsx
+2026-03-02T09:14:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_7.xlsx
+2026-03-02T09:14:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_2.xlsx
+2026-03-02T09:15:00,auth-server-01,LOGIN_FAILED,erin,10.0.1.21,Failed password for erin from 10.0.1.21
+2026-03-02T09:15:20,auth-server-01,LOGIN_FAILED,erin,10.0.1.21,Failed password for erin from 10.0.1.21
+2026-03-02T09:15:45,auth-server-01,LOGIN_SUCCESS,erin,10.0.1.21,Accepted password for erin from 10.0.1.21
+2026-03-02T09:22:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_21.xlsx
+2026-03-02T09:33:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_30.xlsx
+2026-03-02T09:36:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_32.xlsx
+2026-03-02T09:44:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_19.xlsx
+2026-03-02T09:59:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_13.xlsx
+2026-03-02T09:59:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_15.xlsx
+2026-03-02T10:00:00,auth-server-01,LOGIN_FAILED,frank,10.0.1.22,Failed password for frank from 10.0.1.22
+2026-03-02T10:01:00,auth-server-01,LOGIN_FAILED,frank,10.0.1.22,Failed password for frank from 10.0.1.22
+2026-03-02T10:01:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_5.xlsx
+2026-03-02T10:02:00,auth-server-01,LOGIN_FAILED,frank,10.0.1.22,Failed password for frank from 10.0.1.22
+2026-03-02T10:03:00,auth-server-01,LOGIN_FAILED,frank,10.0.1.22,Failed password for frank from 10.0.1.22
+2026-03-02T10:07:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_35.xlsx
+2026-03-02T10:08:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_22.xlsx
+2026-03-02T10:11:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_30.xlsx
+2026-03-02T10:15:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_25.xlsx
+2026-03-02T10:17:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_8.xlsx
+2026-03-02T10:21:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_4.xlsx
+2026-03-02T10:22:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_38.xlsx
+2026-03-02T10:24:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_6.xlsx
+2026-03-02T10:30:00,file-server-01,ACCESS_DENIED,grace,10.0.1.23,Access denied to /finance/payroll
+2026-03-02T10:30:30,file-server-01,ACCESS_DENIED,grace,10.0.1.23,Access denied to /finance/payroll
+2026-03-02T10:30:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_17.xlsx
+2026-03-02T10:31:00,file-server-01,ACCESS_DENIED,grace,10.0.1.23,Access denied to /finance/payroll
+2026-03-02T10:42:36,file-server-01,FILE_ACCESS,eve,10.0.1.104,Opened /shared/report_30.xlsx
+2026-03-02T10:45:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_3.xlsx
+2026-03-02T10:48:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_16.xlsx
+2026-03-02T10:49:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_11.xlsx
+2026-03-02T10:51:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_6.xlsx
+2026-03-02T10:54:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_35.xlsx
+2026-03-02T10:58:48,file-server-01,FILE_ACCESS,carol2,10.0.1.102,Opened /shared/report_7.xlsx
+2026-03-02T10:59:07,file-server-01,FILE_ACCESS,alice,10.0.1.100,Opened /shared/report_3.xlsx
+2026-03-02T11:00:00,auth-server-01,PRIVILEGE_CHANGE,heidi,10.0.0.5,Account heidi added to group=developers by admin01
+2026-03-02T11:09:07,auth-server-01,LOGOUT,alice,10.0.1.100,Session closed for alice
+2026-03-02T11:12:36,auth-server-01,LOGOUT,eve,10.0.1.104,Session closed for eve
+2026-03-02T11:15:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_26.xlsx
+2026-03-02T11:19:48,auth-server-01,LOGOUT,carol2,10.0.1.102,Session closed for carol2
+2026-03-02T11:30:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_15.xlsx
+2026-03-02T11:33:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_16.xlsx
+2026-03-02T11:36:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_19.xlsx
+2026-03-02T11:42:59,file-server-01,FILE_ACCESS,gina,10.0.1.106,Opened /shared/report_5.xlsx
+2026-03-02T11:45:56,file-server-01,FILE_ACCESS,hank,10.0.1.107,Opened /shared/report_36.xlsx
+2026-03-02T11:53:10,file-server-01,FILE_ACCESS,finn,10.0.1.105,Opened /shared/report_30.xlsx
+2026-03-02T11:58:59,auth-server-01,LOGOUT,gina,10.0.1.106,Session closed for gina
+2026-03-02T12:00:00,auth-server-01,LOGIN_FAILED,ivan,10.0.1.24,Failed password for ivan from 10.0.1.24
+2026-03-02T12:06:40,auth-server-01,LOGIN_FAILED,ivan,10.0.1.24,Failed password for ivan from 10.0.1.24
+2026-03-02T12:08:13,file-server-01,FILE_ACCESS,bob2,10.0.1.101,Opened /shared/report_38.xlsx
+2026-03-02T12:12:56,auth-server-01,LOGOUT,hank,10.0.1.107,Session closed for hank
+2026-03-02T12:13:20,auth-server-01,LOGIN_FAILED,ivan,10.0.1.24,Failed password for ivan from 10.0.1.24
+2026-03-02T12:15:10,auth-server-01,LOGOUT,finn,10.0.1.105,Session closed for finn
+2026-03-02T12:20:00,auth-server-01,LOGIN_FAILED,ivan,10.0.1.24,Failed password for ivan from 10.0.1.24
+2026-03-02T12:26:13,auth-server-01,LOGOUT,bob2,10.0.1.101,Session closed for bob2
+2026-03-02T12:26:38,file-server-01,FILE_ACCESS,dan,10.0.1.103,Opened /shared/report_40.xlsx
+2026-03-02T12:26:40,auth-server-01,LOGIN_FAILED,ivan,10.0.1.24,Failed password for ivan from 10.0.1.24
+2026-03-02T13:00:00,auth-server-01,LOGIN_FAILED,svc_batch,10.0.2.10,Failed password for svc_batch from 10.0.2.10
+2026-03-02T13:00:25,auth-server-01,LOGIN_FAILED,svc_batch,10.0.2.10,Failed password for svc_batch from 10.0.2.10
+2026-03-02T13:00:50,auth-server-01,LOGIN_FAILED,svc_batch,10.0.2.10,Failed password for svc_batch from 10.0.2.10
+2026-03-02T13:01:15,auth-server-01,LOGIN_FAILED,svc_batch,10.0.2.10,Failed password for svc_batch from 10.0.2.10
+2026-03-02T13:01:40,auth-server-01,LOGIN_FAILED,svc_batch,10.0.2.10,Failed password for svc_batch from 10.0.2.10
+2026-03-02T13:04:38,auth-server-01,LOGOUT,dan,10.0.1.103,Session closed for dan
+2026-03-02T13:30:00,auth-server-01,LOGIN_SUCCESS,ivan,10.0.1.24,Accepted password for ivan from 10.0.1.24
+2026-03-02T14:00:00,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:00:10,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:00:20,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:00:30,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:00:40,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:00:50,auth-server-01,LOGIN_FAILED,bob,203.0.113.50,Failed password for bob from 203.0.113.50
+2026-03-02T14:30:00,auth-server-01,LOGIN_FAILED,judy,203.0.113.51,Failed password for judy from 203.0.113.51
+2026-03-02T14:31:00,auth-server-01,LOGIN_FAILED,judy,203.0.113.51,Failed password for judy from 203.0.113.51
+2026-03-02T14:32:00,auth-server-01,LOGIN_FAILED,judy,203.0.113.51,Failed password for judy from 203.0.113.51
+2026-03-02T14:33:00,auth-server-01,LOGIN_FAILED,judy,203.0.113.51,Failed password for judy from 203.0.113.51
+2026-03-02T14:34:00,auth-server-01,LOGIN_FAILED,judy,203.0.113.51,Failed password for judy from 203.0.113.51
+2026-03-02T15:00:00,auth-server-01,LOGIN_FAILED,carol,203.0.113.52,Failed password for carol from 203.0.113.52
+2026-03-02T15:00:30,auth-server-01,LOGIN_FAILED,carol,203.0.113.52,Failed password for carol from 203.0.113.52
+2026-03-02T15:01:00,auth-server-01,LOGIN_FAILED,carol,203.0.113.52,Failed password for carol from 203.0.113.52
+2026-03-02T15:01:30,auth-server-01,LOGIN_FAILED,carol,203.0.113.52,Failed password for carol from 203.0.113.52
+2026-03-02T15:02:10,auth-server-01,LOGIN_SUCCESS,carol,203.0.113.52,Accepted password for carol from 203.0.113.52
+2026-03-02T15:30:00,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:30:10,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:30:20,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:30:30,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:30:40,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:30:50,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:31:00,auth-server-01,LOGIN_FAILED,mallory,203.0.113.53,Failed password for mallory from 203.0.113.53
+2026-03-02T15:31:30,auth-server-01,LOGIN_SUCCESS,mallory,203.0.113.53,Accepted password for mallory from 203.0.113.53
+2026-03-02T16:00:00,auth-server-01,ACCOUNT_CREATED,backdoor01,10.0.0.5,Account backdoor01 created group=Administrators by admin01
+2026-03-02T16:05:00,auth-server-01,PRIVILEGE_CHANGE,ivan,10.0.0.5,Account ivan added to group=sudo by admin01
+2026-03-02T16:30:00,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_0.dat
+2026-03-02T16:30:00,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_1.dat
+2026-03-02T16:30:01,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_2.dat
+2026-03-02T16:30:01,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_3.dat
+2026-03-02T16:30:02,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_4.dat
+2026-03-02T16:30:02,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_5.dat
+2026-03-02T16:30:03,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_6.dat
+2026-03-02T16:30:03,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_7.dat
+2026-03-02T16:30:04,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_8.dat
+2026-03-02T16:30:04,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_9.dat
+2026-03-02T16:30:05,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_10.dat
+2026-03-02T16:30:05,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_11.dat
+2026-03-02T16:30:06,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_12.dat
+2026-03-02T16:30:06,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_13.dat
+2026-03-02T16:30:07,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_14.dat
+2026-03-02T16:30:07,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_15.dat
+2026-03-02T16:30:08,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_16.dat
+2026-03-02T16:30:08,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_17.dat
+2026-03-02T16:30:09,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_18.dat
+2026-03-02T16:30:09,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_19.dat
+2026-03-02T16:30:10,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_20.dat
+2026-03-02T16:30:10,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_21.dat
+2026-03-02T16:30:11,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_22.dat
+2026-03-02T16:30:11,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_23.dat
+2026-03-02T16:30:12,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_24.dat
+2026-03-02T16:30:12,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_25.dat
+2026-03-02T16:30:13,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_26.dat
+2026-03-02T16:30:13,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_27.dat
+2026-03-02T16:30:14,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_28.dat
+2026-03-02T16:30:14,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_29.dat
+2026-03-02T16:30:15,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_30.dat
+2026-03-02T16:30:15,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_31.dat
+2026-03-02T16:30:16,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_32.dat
+2026-03-02T16:30:16,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_33.dat
+2026-03-02T16:30:17,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_34.dat
+2026-03-02T16:30:17,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_35.dat
+2026-03-02T16:30:18,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_36.dat
+2026-03-02T16:30:18,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_37.dat
+2026-03-02T16:30:19,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_38.dat
+2026-03-02T16:30:19,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_39.dat
+2026-03-02T16:30:20,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_40.dat
+2026-03-02T16:30:20,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_41.dat
+2026-03-02T16:30:21,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_42.dat
+2026-03-02T16:30:21,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_43.dat
+2026-03-02T16:30:22,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_44.dat
+2026-03-02T16:30:22,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_45.dat
+2026-03-02T16:30:23,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_46.dat
+2026-03-02T16:30:23,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_47.dat
+2026-03-02T16:30:24,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_48.dat
+2026-03-02T16:30:24,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_49.dat
+2026-03-02T16:30:25,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_50.dat
+2026-03-02T16:30:25,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_51.dat
+2026-03-02T16:30:26,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_52.dat
+2026-03-02T16:30:26,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_53.dat
+2026-03-02T16:30:27,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_54.dat
+2026-03-02T16:30:27,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_55.dat
+2026-03-02T16:30:28,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_56.dat
+2026-03-02T16:30:28,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_57.dat
+2026-03-02T16:30:29,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_58.dat
+2026-03-02T16:30:29,file-server-01,FILE_ACCESS,svc_backup,198.51.100.7,Read /archive/file_59.dat
+2026-03-02T17:00:00,file-server-01,ACCESS_DENIED,dave,10.0.1.25,Access denied to /hr/records
+2026-03-02T17:00:15,file-server-01,ACCESS_DENIED,dave,10.0.1.25,Access denied to /hr/records
+2026-03-02T17:00:30,file-server-01,ACCESS_DENIED,dave,10.0.1.25,Access denied to /hr/records
+2026-03-02T17:00:45,file-server-01,ACCESS_DENIED,dave,10.0.1.25,Access denied to /hr/records
+2026-03-02T17:01:00,file-server-01,ACCESS_DENIED,dave,10.0.1.25,Access denied to /hr/records
+2026-03-02T17:30:00,auth-server-01,LOGIN_FAILED,ken,203.0.113.54,Failed password for ken from 203.0.113.54
+2026-03-02T17:32:30,auth-server-01,LOGIN_FAILED,ken,203.0.113.54,Failed password for ken from 203.0.113.54
+2026-03-02T17:35:00,auth-server-01,LOGIN_FAILED,ken,203.0.113.54,Failed password for ken from 203.0.113.54
+2026-03-02T17:37:30,auth-server-01,LOGIN_FAILED,ken,203.0.113.54,Failed password for ken from 203.0.113.54
+2026-03-02T17:40:00,auth-server-01,LOGIN_FAILED,ken,203.0.113.54,Failed password for ken from 203.0.113.54
+2026-03-02T18:00:00,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:08,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:16,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:24,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:32,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:40,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:48,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:00:56,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:01:04,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:01:12,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:01:20,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55
+2026-03-02T18:01:28,auth-server-01,LOGIN_FAILED,leo,203.0.113.55,Failed password for leo from 203.0.113.55

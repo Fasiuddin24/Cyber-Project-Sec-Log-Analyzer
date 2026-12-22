@@ -1,0 +1,17 @@
+scenario_id,description,label,expected_rules,event_ids
+B01,"Normal working day: logins, file access, logouts, occasional single typo",benign,,2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;30;31;32;33;34;35;38;41;42;43;44;45;46;47;48;51;53;54;55;56;57;58;59;60;62;63;64;65;66;67;68;69;70;71;72;75;76;78;80;81;88
+B02,Two failed logins then success (below R1 and R2 thresholds),benign,,27;28;29
+B03,"Four failed logins, one below the R1 threshold of 5 (boundary)",benign,,36;37;39;40
+B04,"Three access-denied events, one below the R5 threshold of 4 (boundary)",benign,,49;50;52
+B05,Routine group change to a non-privileged group,benign,,61
+B06,"Five failed logins spread over 27 minutes, then a success an hour later",benign,,73;74;77;79;82;89
+B07,"Service account with an expired password retrying 5 times (benign, expected FALSE POSITIVE for R1)",benign,,83;84;85;86;87
+M01,Brute force: 6 failed logins in 50 seconds,suspicious,R1,90;91;92;93;94;95
+M02,Boundary: exactly 5 failed logins (threshold) in 240 seconds,suspicious,R1,96;97;98;99;100
+M03,4 failed logins then a success from the same IP,suspicious,R2,101;102;103;104;105
+M04,7 failed logins then a success (should trigger R1 and R2),suspicious,R1;R2,106;107;108;109;110;111;112;113
+M05,New account added to Administrators and existing account added to sudo,suspicious,R3,114;115
+M06,60 events from one IP in 30 seconds (automated bulk access),suspicious,R4,116;117;118;119;120;121;122;123;124;125;126;127;128;129;130;131;132;133;134;135;136;137;138;139;140;141;142;143;144;145;146;147;148;149;150;151;152;153;154;155;156;157;158;159;160;161;162;163;164;165;166;167;168;169;170;171;172;173;174;175
+M07,5 access-denied events in 60 seconds,suspicious,R5,176;177;178;179;180
+M08,Slow brute force: 5 failures 150 s apart (EXPECTED FALSE NEGATIVE: evades the 300 s window),suspicious,R1,181;182;183;184;185
+M09,Intense brute force: 12 failed logins in 88 seconds (escalates to High),suspicious,R1,186;187;188;189;190;191;192;193;194;195;196;197

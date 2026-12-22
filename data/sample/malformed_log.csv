@@ -1,0 +1,10 @@
+timestamp,source,event_type,username,source_ip,message
+2026-03-02T09:00:00,auth-server-01,LOGIN_SUCCESS,alice,10.0.1.5,Accepted password for alice
+
+not-a-date,auth-server-01,LOGIN_FAILED,bob,10.0.1.6,Failed password
+2026-03-02T09:01:00,auth-server-01,,carol,10.0.1.7,Missing event type
+2026-03-02T09:02:00,auth-server-01,LOGIN_FAILED,dan,10.0.1.8,Too,many,fields,here
+2026-03-02T09:03:00,auth-server-01,LOGIN_FAILED,erin,999.1.1.1,Impossible IP address
+2026-03-02T09:04:00,auth-server-01,LOGIN_FAILED
+,auth-server-01,LOGIN_FAILED,frank,10.0.1.9,Missing timestamp
+2026-03-02T09:05:00,auth-server-01,LOGOUT,alice,10.0.1.5,Session closed
