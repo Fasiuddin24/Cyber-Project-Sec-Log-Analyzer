@@ -1,4 +1,4 @@
-# Team plan: 2 members, 6 days
+# Team plan: 2 members
 
 **Member A = Builder (data, parser, detection rules, design/implementation write-up)**
 **Member B = Analyst (storage/CLI, testing, evaluation, literature, results write-up)**
