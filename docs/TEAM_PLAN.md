@@ -16,8 +16,8 @@ Both members must be able to explain the WHOLE system in the viva (brief, Sectio
 | Demo | Steps 1-4 (problem, dataset, benign run, 3 suspicious runs) | Steps 5-6 (saved output, FP/FN, metrics, limitations) |
 | GitHub | Repo owner, final checks | Issues, weekly log, checking that CI passes |
 
-## Day by day
-| Day | Fasiuddin |  Waseem  |
+## Sprint by Sprint
+| Sprint | Fasiuddin |  Waseem  |
 |-----|---------- |----------|
 | 1 | Run `generate-data`, open `auth_log.csv` and `labels.csv`, read `parser.py`. Screenshot dataset and malformed-input run. | Collect 5-8 genuine sources (start with the brief's reference list, then NIST SP 800-92, MITRE ATT&CK brute-force technique, OWASP logging guidance). Draft Ch 1 and the scope/ethics text. |
 | 2 | Read `rules.py` and `engine.py`; explain R1-R3 in your own words; confirm thresholds are justified in `RULES.md`. Draft Ch 4 (architecture diagram, schemas, rules table). | Read `storage.py`, `cli.py`, `redact.py`; run analyze with `--db/--json/--csv/--redact`; inspect the SQLite file. Take screenshots of alerts and saved output. Finish Ch 2 draft. |
