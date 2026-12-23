@@ -4,12 +4,7 @@
 | Date    | Member   | Tasks completed                                     | Decisions made                                    | Blockers | Commits / reviewed by |
 |-------- |----------|-----------------                                    |----------------                                   |----------|-----------------------|
 |23/12/26 |Fasiuddin |Created the GitHub repository, cloned it, copied the project files in, set up a Python virtual environment  Python standard library only; synthetic data only, and ran the full test suite (48 passed). Added the README team section | Worked on a single main branch
-                                                                          
-|23/12/26 |Fasiuddin |Read and committed the data models, rule configuration  Rules are configured through `config/rules.json` 
-									     so thresholds can be changed without editing code
-                     loader and CSV parser. Ran the 8 parser tests. Studied
-                     how malformed rows are rejected and how fatal and non-                                                   
-                     fatal errors differ.                                 |                                                   |          |                   |
+|23/12/26 |Fasiuddin |Read and committed the data models, rule configuration, loader and CSV parser. Ran the 8 parser tests. Studied how malformed rows are rejected and how fatal and non-fatal errors differ.|Rules are configured through `config/rules.json` so thresholds can be changed without editing code                                                   |          |                
 |23/12/26 |Fasiuddin |Committed the synthetic dataset generator, data dict    Labels kept in a separate file; B07 (false positive)
                                                                              and M08 (false negative included deliberately for 
                                                                              honest error analysis; window is inclusive and 
@@ -38,4 +33,5 @@
 |         |          |                                                     |                                                    |          |>
 |         |          |                                                     |                                                    |          |>
 
-
+Rules are configured through `config/rules.json` 
+									     so thresholds can be changed without editing code
